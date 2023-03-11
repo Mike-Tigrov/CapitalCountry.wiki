@@ -1,6 +1,6 @@
 Welcome to the CapitalCountry wiki!
 
-This ip my first app for Android on Google Play.
+This is my first app for Android on Google Play.
 
 You can test it!
 
